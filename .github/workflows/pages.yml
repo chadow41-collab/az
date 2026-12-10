@@ -23,6 +23,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Validate game JavaScript
+        run: |
+          sed -n '/<script type="module">/,/<\\/script>/p' index.html | sed '1d;$d' > /tmp/neon-vault.mjs
+          node --check /tmp/neon-vault.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
