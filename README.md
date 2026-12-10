@@ -23,7 +23,7 @@ Puis ouvre http://localhost:8000.
 
 ## Publication
 
-Le workflow GitHub Actions dans .github/workflows/pages.yml publie automatiquement le site sur GitHub Pages à chaque push sur main. Dans les paramètres du dépôt, vérifie que Pages autorise les déploiements via GitHub Actions.
+Le workflow GitHub Actions dans .github/workflows/pages.yml publie automatiquement le site sur GitHub Pages à chaque push sur main. Avant le premier déploiement, ouvre **Settings → Pages → Build and deployment** et choisis **GitHub Actions** comme source. Cette activation initiale doit être faite par le propriétaire du dépôt. Ensuite, chaque push sur main déclenche la publication et l'URL apparaît dans le workflow Actions.
 
 ## Technologies
 
